@@ -1,0 +1,1 @@
+curl -o proxies.txt "https://api.proxyscrape.com/?request=getproxies&proxytype=http"

@@ -1,0 +1,11 @@
+--2025-06-24 08:13:33--  https://api.proxyscrape.com/?request=getproxies
+Resolving api.proxyscrape.com (api.proxyscrape.com)... 104.18.11.5, 104.18.10.5
+Connecting to api.proxyscrape.com (api.proxyscrape.com)|104.18.11.5|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/plain]
+Saving to: ‘daili.txt’
+
+daili.txt                                              [<=>                                                                                                             ]       0  --.-KB/s               daili.txt                                              [ <=>                                                                                                            ] 667.14K  --.-KB/s    in 0.01s   
+
+2025-06-24 08:14:01 (50.6 MB/s) - ‘daili.txt’ saved [683155]
+
