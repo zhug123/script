@@ -1,0 +1,13 @@
+[INFO] task_mode 'http' 已存在，跳过插入
+ * Serving Flask app 'cc'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5003
+ * Running on http://199.204.97.74:5003
+[33mPress CTRL+C to quit[0m
+38.182.96.23 - - [24/Jun/2025 09:44:41] "GET /?url=http://jjxxyy.com&port=80&duration=60 HTTP/1.0" 200 -
+127.0.0.1 - - [24/Jun/2025 09:45:44] "GET /?url=http://jjxxyy.com&port=80&duration=60 HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2025 10:08:06] "GET /?url=http://jjxxyy.com&port=80&duration=60 HTTP/1.1" 200 -
+207.90.244.6 - - [24/Jun/2025 10:13:39] "GET / HTTP/1.1" 200 -
+207.90.244.6 - - [24/Jun/2025 10:13:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

@@ -1,0 +1,8 @@
+命令：
+node TLS.js <目标> <时间> <速率> <线程> <代理List>
+
+示例：
+node TLS.js https://google.com 60 64 5 proxy.txt
+
+安装：
+npm install net http2 tls cluster url path crypto user-agents fs header-generator axios
