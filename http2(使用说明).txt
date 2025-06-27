@@ -1,0 +1,13 @@
+✅更新随机字符串
+✅更新随机请求头
+✅新增个性化浏览器
+❌移除日志记录选项
+
+命令：
+node HTTP2.js <目标> <时间> <线程> <速率> <代理文件>
+
+示例：
+node HTTP2.js https://google.com 60 5 64 proxy.txt
+
+安装：
+npm install crypto fs url cluster http2 tls colors net

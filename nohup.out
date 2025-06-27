@@ -12722,3 +12722,20 @@ ModuleNotFoundError: No module named 'flask'
 162.216.149.39 - - [27/Jun/2025 07:26:49] "[31m[1m\x16\x03\x01\x00Ê\x01\x00\x00Æ\x03\x03\x85§P/ÖÈ\x96[t·Øèm_»vJ:\x9aÂ\x00\x1a¥M\x90<\x0d9ÿã§¿\x00\x00hÌ\x14Ì\x13À/À+À0À,À\x11À\x07À'À#À\x13À\x09À(À$À\x14À[0m" 400 -
 45.135.194.47 - - [27/Jun/2025 09:10:13] code 400, message Bad request syntax ('JDWP-Handshake')
 45.135.194.47 - - [27/Jun/2025 09:10:13] "[31m[1mJDWP-Handshake[0m" 400 -
+[INFO] task_mode 'http' 已存在，跳过插入
+ * Serving Flask app 'http2'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5007
+ * Running on http://199.204.97.74:5007
+[33mPress CTRL+C to quit[0m
+[INFO] 成功插入 task_mode: http2, http://199.204.97.74:5007
+ * Serving Flask app 'http2'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5007
+ * Running on http://199.204.97.74:5007
+[33mPress CTRL+C to quit[0m
+38.182.96.23 - - [27/Jun/2025 10:41:02] "GET /?url=https://100csgo.com/&port=80&duration=60 HTTP/1.0" 200 -
